@@ -1,0 +1,33 @@
+{
+  "name": "creditCardInvoiceExtractor",
+  "version": "1.0.0",
+  "description": "Extrator de transações de faturas",
+  "type": "commonjs",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsc"
+  },
+  "keywords": [
+    "itau",
+    "pdf",
+    "extractor",
+    "credit-card",
+    "finance"
+  ],
+  "author": "Eduardo Kraus Nunes",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "exceljs": "^4.4.0",
+    "pdf-parse": "^2.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
