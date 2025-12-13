@@ -102,8 +102,8 @@ Se as transações não forem extraídas corretamente:
 ```
 extrator-fatura-itau/
 ├── src/
-│   ├── extractor.ts      # Classe principal do extrator
-│   └── index.ts          # Exemplo de uso
+│   ├── extractor.ts      
+│   └── index.ts          
 ├── package.json
 ├── tsconfig.json
 ├── README.md
@@ -117,8 +117,8 @@ extrator-fatura-itau/
 
 ```json
 {
-  "start": "tsx src/index.ts",        // Executa o extrator
-  "build": "tsc",                     // Compila TypeScript
+  "start": "tsx src/index.ts",
+  "build": "tsc",
 }
 ```
 
