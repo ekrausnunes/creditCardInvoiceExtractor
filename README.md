@@ -48,8 +48,8 @@ Ideal para quem deseja organizar gastos, criar relatórios personalizados ou int
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/seu-usuario/extrator-fatura-itau.git
-cd extrator-fatura-itau
+git clone https://github.com/seu-usuario/creditCardInvoiceExtractor.git
+cd creditCardInvoiceExtractor
 ```
 
 2. Instale as dependências:
